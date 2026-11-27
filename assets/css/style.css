@@ -1,4 +1,6 @@
- * {
+@import url(veriaveis.css);
+
+* {
      box-sizing: border-box;
      font-family: font;
      /*regras gerais*/
@@ -10,7 +12,7 @@
  }
 
  header {
-     background: #7F1210;
+     background:var(--cor-principal);
      padding: 10px;
      border-radius: 10px;
  }
@@ -28,8 +30,8 @@
  }
 
  main {
-     background-color: #F1E3D3;
-     width: 2000px;
+     background-color: var(--cor-main);
+     width: 1000px;
      margin: 0 auto;
      padding: 0 10px;
      padding-bottom: 15px;
@@ -38,8 +40,8 @@
  }
 
  body {
-     margin: 0px;
-     background: #FFFAF5;
+     margin: 0 auto;
+     background: var(--cor-body);
  }
 
  table {
@@ -52,7 +54,7 @@
  }
 
  th {
-     background-color: #7F1210;
+     background-color:var(--cor-principal);
      padding: 5px;
      border: 1px solid black;
  }
@@ -67,7 +69,7 @@
  img {
      width: 400px;
      height: 300px;
-     border: 1px solid #7F1210;
+     border: 1px solid var(--cor-principal);
      padding: 5px;
      border-radius: 5px;
      margin: 0 auto;
@@ -78,7 +80,7 @@
  iframe {
      width: 400px;
      height: 300px;
-     border: 1px solid #7F1210;
+     border: 1px solid var(--cor-principal);
      padding: 5px;
      border-radius: 5px;
      margin: 0 auto;
@@ -87,14 +89,13 @@
  }
 
  h1 {
-     color: #382019;
+     color:var(--letras);
      /* alinhamento */
      text-align: center;
-
  }
 
  h2 {
-     color: r#382019;
+     color:var(--letras);
  }
 
  ol,
@@ -103,7 +104,7 @@
  }
 
  li {
-     color: #603626
+     color:var(--letras)
  }
 
  footer {
@@ -115,7 +116,7 @@
 
  /* css da pagina index */
  figure {
-    background:#7F1210;
+    background:var(--cor-principal);
     color:white;
     text-align: center;
     font-weight:bold;
@@ -131,7 +132,7 @@
 
  #receitas {
      display:grid;
-     grid-template-columns: 1fr 1fr 1fr ;
+     grid-template-columns: 1fr 1fr 1fr;
  }
 
  #receitas img {
@@ -141,3 +142,9 @@
  }
 
  /* final do css index */
+ #titulo{
+    background-image:url('../img/bolo\ de\ cenoura\ fundo.jfif');
+    height:30vh;
+    margin-bottom:15;
+    background-repeat: no-repeat;
+ }
