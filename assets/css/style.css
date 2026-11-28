@@ -8,7 +8,7 @@
 
  @font-face {
      font-family: 'font';
-     src: url('fonts/font.ttf');
+     src: url('../fonts/fonte.ttf');
  }
 
  header {
@@ -37,6 +37,7 @@
      padding-bottom: 15px;
      margin-bottom: 10px;
      border-radius: 10px;
+     padding-top:20px;
  }
 
  body {
@@ -92,6 +93,7 @@
      color:var(--letras);
      /* alinhamento */
      text-align: center;
+     font-size:50px;
  }
 
  h2 {
@@ -143,8 +145,15 @@
 
  /* final do css index */
  #titulo{
-    background-image:url('../img/bolo\ de\ cenoura\ fundo.jfif');
-    height:30vh;
-    margin-bottom:15;
+    background-image:url('../img/Bolo-vulcao-de-cenoura-com-brigadeiro.jpg');
+    height:20vh;
+    margin-bottom:10px;
     background-repeat: no-repeat;
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    border-radius:5px;
+    background-attachment: fixed;
  }
